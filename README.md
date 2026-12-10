@@ -14,7 +14,7 @@ $COOL is a digital currency for the era of high technology. It is designed to su
 
 ## Community
 
-- Telegram group: [t.me/+ChBA5G1S1eI5YTE6](https://t.me/+ChBA5G1S1eI5YTE6)
+- Telegram group: [t.me/coolercoin_official](https://t.me/coolercoin_official)
 
 ## How to get $COOL
 
@@ -24,7 +24,7 @@ $COOL is a jetton on the TON blockchain. You can receive it by transfer from ano
 
 Мы раздаём $COOL бесплатно каждому желающему — просто пришли адрес своего кошелька Tonkeeper.
 
-**Официальный канал раздачи:** [Telegram: CoolerCoin Airdrop](https://t.me/+ChBA5G1SleI5YTE6)
+**Официальный канал раздачи:** [Telegram: CoolerCoin Airdrop](https://t.me/coolercoin_official)
 
 Как получить:
 1. Открой Tonkeeper → **Получить** → покажи QR-код или скопируй адрес.
@@ -38,5 +38,6 @@ $COOL is a jetton on the TON blockchain. You can receive it by transfer from ano
 ## Disclaimer
 
 $COOL is a community token. It is not investment advice and carries the standard risks of digital assets. Do your own research before any transaction.
+
 
 
